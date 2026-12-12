@@ -1,0 +1,28 @@
+ROBO YT UPLOADER - Legal, Disclaimer & Third-Party Notices
+==========================================================
+
+1. Disclaimer
+   - ROBO YT UPLOADER is provided "AS IS" without warranty of any kind, express
+     or implied.
+   - Users are solely responsible for complying with YouTube's Terms of Service,
+     API quota limits, copyright/music licensing rules, and community guidelines
+     for any content uploaded using this software.
+   - The software automatically creates .pre_clipuploader.bak backup files before
+     modifying Streamer.bot or OBS Studio configuration files.
+
+2. Trademark & Affiliation Notice
+   - ROBO YT UPLOADER is an independent tool and is NOT affiliated with, endorsed
+     by, or sponsored by Google / YouTube, Twitch, Kick, OBS Studio, Aitum, or
+     Streamer.bot. All trademarks belong to their respective owners.
+
+3. Third-Party Software Notices
+   - FFmpeg (https://ffmpeg.org/): Used for optional 16:9 to 9:16 vertical video
+     conversion. FFmpeg is licensed under the LGPL/GPL. Source code and license
+     details are available at https://ffmpeg.org/legal.html.
+   - Google API Python Client / google-auth-oauthlib: Apache License 2.0.
+   - Pillow: HPND License.
+   - Requests: Apache License 2.0.
+
+4. Software License
+   - Copyright (c) 2026 ROBO. All rights reserved.
+   - Free to use for personal streaming and content creation.
